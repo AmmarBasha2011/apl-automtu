@@ -1,0 +1,20 @@
+{
+  "name": "automtu",
+  "package": "automtu",
+  "version": "1.0.0",
+  "title": "مكتبة automtu — مكتبة automtu للغة APL للغة APL",
+  "description": "مكتبة automtu للغة APL. كلمات عربية للغة APL تلف حزمة automtu.",
+  "entry": "automtu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "automtu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "automtu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-automtu"
+}
