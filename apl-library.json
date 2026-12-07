@@ -2,7 +2,7 @@
   "name": "automtu",
   "package": "automtu",
   "version": "1.0.0",
-  "title": "مكتبة automtu — مكتبة automtu للغة APL للغة APL",
+  "title": "مكتبة automtu للغة APL",
   "description": "مكتبة automtu للغة APL. كلمات عربية للغة APL تلف حزمة automtu.",
   "entry": "automtu_funcs.py",
   "license": "PSF-2.0",
